@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer - WoodTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div>
+        <h2>WoodTrack</h2>
+        <p>Wood Business Management</p>
+    </div>
+    <a href="index.html" class="back-link">← Dashboard</a>
+</header>
+
+<main class="container">
+
+    <h1 id="pageTitle">Add New Customer</h1>
+    <p class="subtitle">Enter customer purchase details.</p>
+
+    <section class="form-section">
+        <h2>Customer Details</h2>
+
+        <div class="customer-fields">
+            <div>
+                <label>Customer Name</label>
+                <input type="text" id="customerName"
+                    placeholder="Enter customer name">
+            </div>
+
+            <div>
+                <label>Purchase Date</label>
+                <input type="date" id="purchaseDate">
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Wood Purchase Details</h2>
+
+        <div class="table-scroll">
+            <table class="entry-table">
+                <thead>
+                    <tr>
+                        <th>Breadth × Thickness</th>
+                        <th>Total Feet</th>
+                        <th>Rate / Foot (₹)</th>
+                        <th>Amount (₹)</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="woodRows"></tbody>
+            </table>
+        </div>
+
+        <button type="button" class="secondary-btn" id="addWood">
+            + Add Another Wood Size
+        </button>
+
+        <div class="total-line">
+            <span>Wood Amount</span>
+            <strong id="totalAmount">₹0.00</strong>
+        </div>
+    </section>
+
+    <section class="form-section">
+        
+<section class="form-section">
+    <section class="form-section">
+    <div class="charges-row">
+
+        <div class="charge-field">
+            <label>Vehicle Charges (₹)</label>
+            <input type="number" id="vehicleCharges"
+                   placeholder="Enter amount" min="0" step="any">
+        </div>
+
+        <div class="charge-field">
+            <label>GST Charges (₹)</label>
+            <input type="number" id="gstCharges"
+                   placeholder="Enter amount" min="0" step="any">
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="total-line">
+        <span>Grand Total</span>
+        <strong id="grandTotal">₹0.00</strong>
+    </div>
+</section>
+
+    <section class="form-section">
+        <h2>Payment Details</h2>
+        <p class="subtitle">
+            Record each advance or additional payment.
+        </p>
+
+        <div class="table-scroll">
+            <table class="entry-table">
+                <thead>
+                    <tr>
+                        <th>Payment Date</th>
+                        <th>Payment Amount (₹)</th>
+                        <th>Payment Method</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="paymentRows"></tbody>
+            </table>
+        </div>
+
+        <button type="button" class="secondary-btn" id="addPayment">
+            + Add Payment
+        </button>
+
+        <div class="payment-summary">
+            <div>
+                <span>Total Paid</span>
+                <strong id="totalPaid">₹0.00</strong>
+            </div>
+
+            <div>
+                <span>Balance Amount</span>
+                <strong id="balanceAmount">₹0.00</strong>
+            </div>
+        </div>
+    </section>
+
+    <div class="form-actions">
+        <a href="index.html" class="cancel-btn">Cancel</a>
+        <button type="button" id="saveCustomer">Save Customer</button>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

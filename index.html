@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WoodTrack Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div>
+        <h2>WoodTrack</h2>
+        <p>Wood Business Management</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="page-heading">
+        <div>
+            <h1>Dashboard</h1>
+            <p>Manage your customers and wood purchases.</p>
+        </div>
+
+        <button onclick="location.href='customer.html'">
+            + Add New Customer
+        </button>
+    </div>
+
+    <section class="summary">
+        <div class="card">
+            <p>Total Customers</p>
+            <h2 id="customerCount">0</h2>
+        </div>
+
+        <div class="card">
+            <p>Total Sales</p>
+            <h2 id="totalSales">₹0.00</h2>
+        </div>
+
+        <div class="card">
+            <p>Pending Balance</p>
+            <h2 id="pendingBalance">₹0.00</h2>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <h2>Customer Records</h2>
+
+        <input
+            type="search"
+            id="searchCustomer"
+            placeholder="Search customer name..."
+        >
+
+        <div class="table-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Purchase Date</th>
+                        <th>Total Amount</th>
+                        <th>Paid</th>
+                        <th>Balance</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="customerList"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage">No customer records yet.</p>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
